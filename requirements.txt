@@ -1,0 +1,12 @@
+
+.\.venv\Scripts\Activate.ps1
+
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
+
+
+
+terminal 2:
+
+cd "C:\Users\ADARSH TELI\OneDrive\Desktop\self-corrective-rag\frontend"
+
+npm run dev
